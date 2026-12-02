@@ -13,7 +13,34 @@
 </head>
 <body>
 
-<img src="khokon.png">
+<img src="khokon.png" height="450px" width="350px">
 
+    <h2>My PDF</h2>
+
+    <iframe 
+        src="2217676665.pdf"
+        width="100%"
+        height="600px">
+    </iframe>
+    
+    <a href="2217676665.pdf" download>
+    Download PDF
+</a>
+
+<script>
+    function showPDF() {
+
+    const container = document.getElementById("pdf-container");
+
+    container.innerHTML = `
+        <iframe
+            src="2217676665.pdf"
+            width="100%"
+            height="600px">
+        </iframe>
+    `;
+
+}
+</script>
 </body>
 </html>
